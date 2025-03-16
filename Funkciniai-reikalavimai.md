@@ -39,3 +39,11 @@ Užduotys:<br/>
 3. Vartotojas gali pasirinkti konkretų istorijos įrašą ir peržiūrėti detalius analizės rezultatus
 4. Sistema užtikrina, kad istorijos įrašai būtų atnaujinami realiu laiku ir išliktų prieinami net ir perkrovus puslapį
 ***
+###  Istorijos Ištrynimo Funkcija
+**Sistema leidžia vartotojui ištrinti pasirinktą istorijos įrašą arba visą istoriją** <br/><br/>
+Užduotys:<br/>
+1. Vartotojo sąsajoje šalia kiekvieno istorijos įrašo pateikiamas ištrynimo mygtukas
+2. Vartotojas gali pasirinkti ištrinti konkretų įrašą arba, jei reikia, visą istoriją
+3. Gavus ištrynimo užklausą, sistema pašalina atitinkamus duomenis
+4. Sistema realiu laiku atnaujina istorijos peržiūros modulį ir praneša vartotojui apie sėkmingą ištrynimo operaciją
+***
