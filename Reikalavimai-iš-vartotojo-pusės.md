@@ -1,4 +1,3 @@
-# Reikalavimai iš vartotojo pusės
 ### Įkelti privatumo politiką
 **Jeigu įkelta privatumo politika buvo sėkmingai apdorota, sistema praneša apie sėkminga privatumo politikos įkėlimą.** <br/>
 **Jeigu įkelta privatumo politika nebuvo sėkmingai apdorota, sistema praneša apie nesėkminga privatumo politikos įkėlimą ir prašo patikrinti įkeliamus duomenys ir bandyti dar kartą.**<br/><br/>
