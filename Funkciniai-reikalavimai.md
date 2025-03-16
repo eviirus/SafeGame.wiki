@@ -27,9 +27,15 @@ Priėmimo kriterijai:<br/>
 4. Rezultatai rodomi vartotojui iš karto po analizės atlikimo.<br/>
 
 Užduotys:<br/>
-1. Sukurti dirbtinio intelekto analizės modulį
-2. Sukurti rezultatų vizualizaciją vartotojo sąsajoje
-3. Išsaugoti analizės rezultatus duomenų bazėje
+1. Sukurti API endpointą analizės rezultatams gauti (Back-end)
+2. Sukurti duomenų struktūrą analizei saugoti (Back-end)
+3. ntegruoti AI API, kad sistema galėtų siųsti privatumo politiką analizei (Back-end)
+4. Apdoroti gautus AI analizės rezultatus į struktūrizuotą formatą (Back-end)
+5. Sukurti duomenų bazės schemą analizės rezultatų saugojimui (Back-end)
+6. Sukurti vartotojo sąsają rezultatų atvaizdavimui sąrašo forma (Front-end)
+7. Sujungti vartotojo sąsają su analizės rezultatų API (Front-end)
+8. Užtikrinti, kad rezultatų atvaizdavimas būtų aiškus ir vizualiai struktūrizuotas (Front-end)
+9. Pridėti klaidų pranešimus nesėkmingo analizės gavimo atveju (Front-end)
 ***
 ###  Istorijos Sekimo Funkcionalumas
 **Vartotojas turi matyti galimybę peržiūrėti savo istoriją** <br/><br/>
