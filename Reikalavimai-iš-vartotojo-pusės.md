@@ -14,3 +14,5 @@ Užduotys:<br/>
 3. Sistema atitinkamai pažymi kokius duomenys ir kokią prieiga turi pateiktos privatumo politikos sistema.
 4. Vartotojas gali peržiūrėti struktūrizuota informaciją apie privatumo politiką tiesiogiai sistemoje.
 5. Pateikta informacija išsaugoma duomenų bazėje, tam, kad kitam vartotojui pateikus tą pačią privatumo politiką, gauti atsakymą greičiau.
+
+***
