@@ -29,13 +29,8 @@ Priėmimo kriterijai:<br/>
 Užduotys:<br/>
 1. Sukurti API endpointą analizės rezultatams gauti (Back-end)
 2. Sukurti duomenų struktūrą analizei saugoti (Back-end)
-3. ntegruoti AI API, kad sistema galėtų siųsti privatumo politiką analizei (Back-end)
-4. Apdoroti gautus AI analizės rezultatus į struktūrizuotą formatą (Back-end)
-5. Sukurti duomenų bazės schemą analizės rezultatų saugojimui (Back-end)
-6. Sukurti vartotojo sąsają rezultatų atvaizdavimui sąrašo forma (Front-end)
-7. Sujungti vartotojo sąsają su analizės rezultatų API (Front-end)
-8. Užtikrinti, kad rezultatų atvaizdavimas būtų aiškus ir vizualiai struktūrizuotas (Front-end)
-9. Pridėti klaidų pranešimus nesėkmingo analizės gavimo atveju (Front-end)
+3. Apdoroti gautus AI analizės rezultatus į struktūrizuotą formatą (Back-end)
+4. Sukurti vartotojo sąsają rezultatų atvaizdavimui sąrašo forma (Front-end)
 ***
 ###  Istorijos Sekimo Funkcionalumas
 **Vartotojas turi matyti galimybę peržiūrėti savo istoriją** <br/><br/>
