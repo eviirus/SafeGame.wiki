@@ -15,4 +15,10 @@ Priėmimo kriterijai:<br/>
 3. Analizės rezultatai pateikiami vartotojo pasirinkta kalba.
 4. Kalbos nustatymai išsaugomi ir pritaikomi kiekvienam sesijos metu atliktam veiksmui.
 ***
-
+### Vartotojo Patirtis ir Sąsajos Intuityvumas
+**Sistema turi būti kuriama atsižvelgiant į aukštą vartotojo patirtį, užtikrinant intuityvią, lengvai naudojamą ir prieinamą sąsają tiek staliniams, tiek mobiliesiems įrenginiams** <br/><br/>
+Priėmimo kriterijai:<br/>
+1. Sukurti reaguojančią vartotojo sąsają, optimizuotą įvairiems įrenginiams ir naršyklėms
+2. Įgyvendinti aiškius navigacijos sprendimus bei meniu struktūrą, kad vartotojas lengvai rastų reikiamą informaciją
+3. Atlikti vartotojų testavimus ir rinkti grįžtamąjį ryšį siekiant tobulinti sąsajos intuityvumą
+***
