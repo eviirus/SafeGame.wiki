@@ -23,7 +23,7 @@ Užduotys:<br/>
 Priėmimo kriterijai:<br/>
 1. Sistema analizuoja įkeltą privatumo politiką dirbtinio intelekto pagalba.
 2. Sistema pateikia analizės rezultatus aiškia ir suprantama struktūra.
-3 	Sąraše išskiriami pagrindiniai privatumo politikos aspektai su antraštėmis: renkami duomenys, duomenų saugojimas, dalijimas su trečiosiomis šalimis.
+3. Sąraše išskiriami pagrindiniai privatumo politikos aspektai su antraštėmis: renkami duomenys, duomenų saugojimas, dalijimas su trečiosiomis šalimis.
 4. Rezultatai rodomi vartotojui iš karto po analizės atlikimo.<br/>
 
 Užduotys:<br/>
