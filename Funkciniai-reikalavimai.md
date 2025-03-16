@@ -33,7 +33,7 @@ Užduotys:<br/>
 4. Sukurti vartotojo sąsają rezultatų atvaizdavimui sąrašo forma (Front-end)
 ***
 ###  Istorijos Sekimo Funkcionalumas
-**Vartotojas turi matyti galimybę peržiūrėti savo istoriją** <br/><br/>
+**Vartotojas turi galimybę peržiūrėti savo istoriją** <br/><br/>
 Užduotys:<br/>
 1. Sistema įrašo kiekvieno įkeltų dokumentų analizės rezultatus į local storage su susijusiais metaduomenimis
 2. Sistema sukuria vartotojo sąsajos modulį, skirtą istorijos peržiūrai, kuriame pateikiami visi anksčiau įkeltų dokumentų analizės įrašai
