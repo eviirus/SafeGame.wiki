@@ -1,0 +1,17 @@
+# Reikalavimai iš vartotojo pusės
+### Įkelti privatumo politiką
+**Jeigu įkelta privatumo politika buvo sėkmingai apdorota, sistema praneša apie sėkminga privatumo politikos įkėlimą.** <br/>
+**Jeigu įkelta privatumo politika nebuvo sėkmingai apdorota, sistema praneša apie nesėkminga privatumo politikos įkėlimą ir prašo patikrinti įkeliamus duomenys ir bandyti dar kartą.**<br/><br/>
+Užduotys:<br/>
+1. Vartotojas gali įkelti privatumo politiką įklijuojant tekstą arba įkeliant .pdf
+2. Jei įkeltas .pdf dokumentas, sistema konvertuos .pdf į paprastą tekstą, pašalinant netekstinius elementus.
+3. Jei įkeltas tekstas, sistema naudos įkeltą tekstą.
+***
+### Gauti informaciją apie privatumo politiką
+**Vartotojas gali peržiūrėti rezultatą**<br/><br/>
+Užduotys:<br/>
+1. Suskaidytas teksto dalis sistema pateikia dirbtiniam intelektui.
+2. Sistema apdoroja dirbtinio intelekto atsakymą.
+3. Sistema atitinkamai pažymi kokius duomenys ir kokią prieiga turi pateiktos privatumo politikos sistema.
+4. Vartotojas gali peržiūrėti struktūrizuota informaciją apie privatumo politiką tiesiogiai sistemoje.
+5. Pateikta informacija išsaugoma duomenų bazėje, tam, kad kitam vartotojui pateikus tą pačią privatumo politiką, gauti atsakymą greičiau.
