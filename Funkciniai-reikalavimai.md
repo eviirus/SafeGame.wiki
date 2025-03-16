@@ -12,11 +12,22 @@ Priėmimo kriterijai:<br/>
 2. Sistema konvertuoja PDF turinį į paprastą tekstą.
 3. Konvertuotas tekstas neturi papildomų formatavimo elementų (pvz., vaizdų, lentelių, specialių simbolių, jei jie nėra būtini).
 4. Jei konvertavimas nepavyksta, sistema pateikia vartotojui informacinį pranešimą su klaidos aprašymu.<br/>
-
-Užduotys:<br/>
+<br/>Užduotys:<br/>
 1. Sukurti PDF į tekstą konvertavimo modulį
 2. Integruoti PDF konvertavimo funkciją į sistemą
 3. Sukurti vartotojo sąsają PDF įkėlimui
+***
+### Analizės rezultatų pateikimas
+**Sistema turi pateikti privatumo politikos analizės rezultatus aiškiai struktūrizuota sąrašo forma.**<br/><br/>
+Priėmimo kriterijai:<br/>
+1. Sistema analizuoja įkeltą privatumo politiką dirbtinio intelekto pagalba.
+2. Sistema pateikia analizės rezultatus aiškia ir suprantama struktūra.
+3 	Sąraše išskiriami pagrindiniai privatumo politikos aspektai su antraštėmis: renkami duomenys, duomenų saugojimas, dalijimas su trečiosiomis šalimis.
+4. Rezultatai rodomi vartotojui iš karto po analizės atlikimo.<br/>
+<br/>Užduotys:<br/>
+1. Sukurti dirbtinio intelekto analizės modulį
+2. Sukurti rezultatų vizualizaciją vartotojo sąsajoje
+3. Išsaugoti analizės rezultatus duomenų bazėje
 ***
 ###  Istorijos Sekimo Funkcionalumas
 **Vartotojas turi matyti galimybę peržiūrėti savo istoriją** <br/><br/>
