@@ -11,7 +11,7 @@ Priėmimo kriterijai:<br/>
 1. Vartotojas gali įkelti PDF dokumentą.
 2. Sistema konvertuoja PDF turinį į paprastą tekstą.
 3. Konvertuotas tekstas neturi papildomų formatavimo elementų (pvz., vaizdų, lentelių, specialių simbolių, jei jie nėra būtini).
-4. Jei konvertavimas nepavyksta, sistema pateikia vartotojui informacinį pranešimą su klaidos aprašymu.<br/><br/>
+4. Jei konvertavimas nepavyksta, sistema pateikia vartotojui informacinį pranešimą su klaidos aprašymu.<br/>
 
 Užduotys:<br/>
 1. Sukurti PDF į tekstą konvertavimo modulį
