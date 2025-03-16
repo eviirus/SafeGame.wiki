@@ -16,3 +16,12 @@ Užduotys:<br/>
 5. Pateikta informacija išsaugoma duomenų bazėje, tam, kad kitam vartotojui pateikus tą pačią privatumo politiką, gauti atsakymą greičiau.
 
 ***
+### Eksportuoti analizės rezultatus
+**Aš kaip vartotojas noriu turėti galimybę atsisiųsti privatumo politikos analizės rezultatus į savo įrenginį, kad galėčiau juos išsaugoti arba bendrinti su kitais.**<br/><br/>
+Priėmimo kriterijai:<br/>
+1. Vartotojas gali pasirinkti analizės rezultatų atsisiuntimo formatą (PDF, TXT, JSON).
+2. Sistema sugeneruoja atsisiuntimo failą realiuoju laiku arba paima jau esamą rezultatą iš duomenų bazės (jei toks yra).
+3. Atsisiuntimo mygtukas tampa aktyvus tik tada, kai analizė yra pilnai sugeneruota.
+4. Jei atsisiuntimo procesas nepavyksta, sistema informuoja vartotoją apie klaidą ir pateikia galimus sprendimus.
+5. Sugeneruotas failas turi aiškią struktūrą ir tiksliai atvaizduoja analizės rezultatus.
+***
