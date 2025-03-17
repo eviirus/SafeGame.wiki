@@ -37,3 +37,15 @@ Užduotys:<br/>
 2. Sukurti žodyną arba naudoti algoritmus, kad aptiktų rizikingas frazes (pvz., „dalijimasis duomenimis su trečiosiomis šalimis“).
 3. Sukurti vartotojo sąsają, kuri, aptikus riziką, parodo aiškų pranešimą apie riziką.
 ***
+### Galimybė palikti atsiliepimą
+**Vartotojas turi turėti galimybę palikti savo atsiliepimą apie produktą, jo funkcionalumą bei bendrą naudotojo patirtį.**<br/><br/>
+Priėmimo kriterijai:<br/>
+1. Atsiliepimų forma yra pasiekiama iš pagrindinio meniu arba asmeninio skydelio.
+2. Vartotojas gali įvesti tekstinį atsiliepimą ir pasirinkti reitingą (pvz., 1-5 žvaigždutės).
+3. Sėkmingai pateiktas atsiliepimas rodomas atsiliepimų sąraše.<br/>
+
+Užduotys:<br/>
+1. GUI: Sukurti intuityvią atsiliepimų formą su teksto įvedimo lauku ir reitingo pasirinkimo galimybėmis.
+2. Verslo logika: Implementuoti duomenų validaciją ir atsiliepimų įrašymą į duomenų bazę.
+3. Duomenų lygmuo: Integruoti atsiliepimų saugojimą bei peržiūros funkcionalumą, užtikrinant, kad visi atsiliepimai būtų teisingai išsaugoti ir rodomi.
+***
