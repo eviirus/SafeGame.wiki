@@ -33,20 +33,29 @@ Užduotys:<br/>
 4. Sukurti vartotojo sąsają rezultatų atvaizdavimui sąrašo forma (Front-end)
 ***
 ###  Istorijos Sekimo Funkcionalumas
-**Vartotojas turi galimybę peržiūrėti savo istoriją** <br/><br/>
+**Vartotojas turi galimybę peržiūrėti savo istoriją, kurioje rodomi anksčiau įkelti dokumentai ir jų analizės rezultatai.** <br/><br/>
+Priėmimo kriterijai:<br/>
+1. Sistema turi rodyti visų anksčiau įkeltų dokumentų sąrašą su susijusiais metaduomenimis (data, dokumento pavadinimas, analizės santrauka).
+2. Vartotojas gali pasirinkti konkretų istorijos įrašą ir peržiūrėti detalius analizės rezultatus.
+3. Istorijos įrašai išlieka pasiekiami net ir perkrovus puslapį (naudoja local storage ar kitą saugyklą).<br/>
 Užduotys:<br/>
-1. Sistema įrašo kiekvieno įkeltų dokumentų analizės rezultatus į local storage su susijusiais metaduomenimis
-2. Sistema sukuria vartotojo sąsajos modulį, skirtą istorijos peržiūrai, kuriame pateikiami visi anksčiau įkeltų dokumentų analizės įrašai
-3. Vartotojas gali pasirinkti konkretų istorijos įrašą ir peržiūrėti detalius analizės rezultatus
-4. Sistema užtikrina, kad istorijos įrašai būtų atnaujinami realiu laiku ir išliktų prieinami net ir perkrovus puslapį
+1. Sistema įrašo kiekvieno įkeltų dokumentų analizės rezultatus į local storage su susijusiais metaduomenimis.
+2. Sistema sukuria vartotojo sąsajos modulį, skirtą istorijos peržiūrai, kuriame pateikiami visi anksčiau įkeltų dokumentų analizės įrašai.
+3. Vartotojas gali pasirinkti konkretų istorijos įrašą ir peržiūrėti detalius analizės rezultatus.
+4. Sistema užtikrina, kad istorijos įrašai būtų atnaujinami realiu laiku ir išliktų prieinami net ir perkrovus puslapį.
 ***
 ###  Istorijos Ištrynimo Funkcija
-**Sistema leidžia vartotojui ištrinti pasirinktą istorijos įrašą arba visą istoriją** <br/><br/>
+**Sistema leidžia vartotojui ištrinti pasirinktą istorijos įrašą arba, jei reikia, visą istoriją, taip išvalant senus ar nebereikalingus duomenis.** <br/><br/>
+Priėmimo kriterijai:<br/>
+1. Vartotojas turi matyti ištrynimo mygtuką šalia kiekvieno istorijos įrašo.
+2. Gavus ištrynimo užklausą, atitinkami duomenys pašalinami iš saugyklos (local storage ar kt.).
+3. Po ištrynimo istorijos sąrašas atnaujinamas realiu laiku, o vartotojas informuojamas apie sėkmingą operaciją.<br/>
+
 Užduotys:<br/>
-1. Vartotojo sąsajoje šalia kiekvieno istorijos įrašo pateikiamas ištrynimo mygtukas
-2. Vartotojas gali pasirinkti ištrinti konkretų įrašą arba, jei reikia, visą istoriją
-3. Gavus ištrynimo užklausą, sistema pašalina atitinkamus duomenis
-4. Sistema realiu laiku atnaujina istorijos peržiūros modulį ir praneša vartotojui apie sėkmingą ištrynimo operaciją
+1. Vartotojo sąsajoje šalia kiekvieno istorijos įrašo pateikiamas ištrynimo mygtukas.
+2. Vartotojas gali pasirinkti ištrinti konkretų įrašą arba, jei reikia, visą istoriją.
+3. Gavus ištrynimo užklausą, sistema pašalina atitinkamus duomenis.
+4. Sistema realiu laiku atnaujina istorijos peržiūros modulį ir praneša vartotojui apie sėkmingą ištrynimo operaciją.
 ***
 ### PDF failo konvertavimas į kintamąjį
 **Sistema turi konvertuoti PDF dokumentą į kintamąjį, kad būtų galima apdoroti ir analizuoti jo turinį.** <br/><br/>
