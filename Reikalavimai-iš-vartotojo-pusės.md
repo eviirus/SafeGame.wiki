@@ -16,7 +16,7 @@ Užduotys:<br/>
 5. Pateikta informacija išsaugoma duomenų bazėje, tam, kad kitam vartotojui pateikus tą pačią privatumo politiką, gauti atsakymą greičiau.
 
 ***
-### E
+### 
 **Aš kaip vartotojas noriu turėti galimybę atsisiųsti privatumo politikos .**<br/><br/>
 Priėmimo kriterijai:<br/>
 
