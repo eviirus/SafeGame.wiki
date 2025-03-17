@@ -22,3 +22,14 @@ Priėmimo kriterijai:<br/>
 2. Įgyvendinti aiškius navigacijos sprendimus bei meniu struktūrą, kad vartotojas lengvai rastų reikiamą informaciją
 3. Atlikti vartotojų testavimus ir rinkti grįžtamąjį ryšį siekiant tobulinti sąsajos intuityvumą
 ***
+### Sistemos patikimumas ir klaidų valdymas
+**Sistema turi būti patikima ir atspari klaidoms, kad užtikrintų nenutrūkstamą veikimą, net esant nenumatytoms situacijoms, pvz., netinkamam failo įkėlimui arba vidinėms klaidoms.** <br/><br/>
+Priėmimo kriterijai:<br/>
+1.	Sistema turi pranešti vartotojui apie klaidas ir suteikti galimybę pabandyti vėl įkelti failą.
+2.	Jei failas neapdorojamas, turi būti pateikiamos klaidos priežastys.
+3.	Sistema turi turėti atsarginių kopijų kūrimo mechanizmą.
+
+Užduotys:<br/>
+1.	Implementuoti klaidų pranešimą vartotojui.
+2.	Sukurti atsarginių kopijų kūrimo funkciją.
+3.	Išbandyti sistemą su klaidų scenarijais.
