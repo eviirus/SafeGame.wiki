@@ -25,3 +25,9 @@ Priėmimo kriterijai:<br/>
 4. Jei atsisiuntimo procesas nepavyksta, sistema informuoja vartotoją apie klaidą ir pateikia galimus sprendimus.
 5. Sugeneruotas failas turi aiškią struktūrą ir tiksliai atvaizduoja analizės rezultatus.
 ***
+### Interaktyvūs perspėjimai dėl privatumo politikos rizikos
+**Sistema informuoja vartotoją apie rizikingus punktus privatumo politikoje.**<br/><br/>
+Priėmimo kriterijai:<br/>
+1. Teisingai nustatomi rizikingi punktai.
+2. Perspėjimai aiškūs ir suprantami.
+3. Pakeitimai ir perspėjimai saugomi sistemoje.
