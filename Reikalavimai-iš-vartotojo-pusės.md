@@ -30,7 +30,7 @@ Priėmimo kriterijai:<br/>
 Priėmimo kriterijai:<br/>
 1. Teisingai nustatomi rizikingi punktai.
 2. Perspėjimai aiškūs ir suprantami.
-3. Pakeitimai ir perspėjimai saugomi sistemoje.
+3. Pakeitimai ir perspėjimai saugomi sistemoje.<br/>
 Užduotys:<br/>
 1. Sukurti algoritmą, kuris analizuoja įkeltą tekstą arba konvertuotą PDF į tekstą ir išskiria svarbius duomenis.
 2. Sukurti žodyną arba naudoti algoritmus, kad aptiktų rizikingas frazes (pvz., „dalijimasis duomenimis su trečiosiomis šalimis“).
