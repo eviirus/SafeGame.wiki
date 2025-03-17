@@ -58,20 +58,20 @@ Užduotys:<br/>
 3. Gavus ištrynimo užklausą, sistema pašalina atitinkamus duomenis.
 4. Sistema realiu laiku atnaujina istorijos peržiūros modulį ir praneša vartotojui apie sėkmingą ištrynimo operaciją.
 ***
-### PDF failo konvertavimas į kintamąjį
-**Sistema turi konvertuoti PDF dokumentą į kintamąjį, kad būtų galima apdoroti ir analizuoti jo turinį.** <br/><br/>
+### Privatumo politikos analizės gavimas pagal pavadinimą
+**Sistema turi patikrinti, ar privatumo politikos analizė, kurios pavadinimas sutampa su įkelta politika, jau egzistuoja duomenų bazėje. Jei analizė su tokiu pavadinimu jau yra, sistema turi pateikti šiuos rezultatus vartotojui.** <br/><br/>
 Priėmimo kriterijai:<br/>
-1. Vartotojas gali įkelti PDF dokumentą.
-2. Sistema konvertuoja PDF į tekstą ar kitą struktūrizuotą formatą.
-3. Konvertuotas turinys atitinka PDF dokumentą.
-4. Jei konvertavimas nepavyksta, pateikiamas klaidos pranešimas su paaiškinimu.
-5. Konvertuoti duomenys turi būti prieinami kitoms sistemoms.<br/>
+1. Kai vartotojas įkelia dokumentą, sistema patikrina, ar jo analizės rezultatai jau yra duomenų bazėje.
+2. Dokumentų unikalumas nustatomas pagal pavadinimą ir (arba) turinio parašą (angl. hash).
+3. Jei rezultatai egzistuoja, sistema pateikia išsaugotus duomenis be pakartotinio analizavimo.
+4. Jei rezultatai neegzistuoja, sistema atlieka naują analizę ir išsaugo gautus duomenis.
+5. Jei paieškos metu įvyksta klaida, vartotojui pateikiamas aiškus klaidos pranešimas.<br/>
 
 Užduotys:<br/>
-1. Sukurti vartotojo sąsają PDF failo įkėlimui.
-2. Sukurti algoritmą PDF konvertavimui į tekstą.
-3. Sukurti klaidos pranešimus dėl nesėkmingo konvertavimo.
-4. Užtikrinti, kad duomenys būtų prieinami kitoms sistemoms.
+1. Implementuoti dokumento paieškos mechanizmą duomenų bazėje, naudojant pavadinimą ir turinio parašą.(Back-end)
+2. Užtikrinti, kad sistema tinkamai išsaugo naujai atliktos analizės rezultatus, jei jų dar nėra duomenų bazėje.(Back-end)
+3. Pridėti logiką vartotojo sąsajoje, kad būtų parodyta, jei analizės rezultatai jau egzistuoja.(Front-end)
+4. Užtikrinti, kad vartotojas gautų aiškų pranešimą, kai rezultatai pateikiami iš duomenų bazės, o ne iš naujos analizės.(Front-end)
 ***
 ### Didelių failų apdorojimas
 **Sistema turi gebėti apdoroti didelio dydžio privatumo politikos failus, juos automatiškai skaidydama į mažesnes dalis, jei reikia.** <br/><br/>
