@@ -21,17 +21,17 @@ Užduotys:<br/>
 Priėmimo kriterijai:<br/>
 
 ***
-### Interaktyvūs perspėjimai dėl privatumo politikos rizikos
-**Sistema informuoja vartotoją apie rizikingus punktus privatumo politikoje.**<br/><br/>
+### Galimybė gauti pranešimus apie failų įkėlimo būseną ir galimas problemas
+**Vartotojas turi gauti aiškius ir naudingus pranešimus apie failų įkėlimo būseną ir galimas problemas.**<br/><br/>
 Priėmimo kriterijai:<br/>
-1. Teisingai nustatomi rizikingi punktai.
-2. Perspėjimai aiškūs ir suprantami.
-3. Pakeitimai ir perspėjimai saugomi sistemoje.<br/>
+1. Pranešimų pasiekiamumas:
+2. Aiškūs pranešimai apie klaidas:
+3. Įkėlimo sėkmės patvirtinimas:<br/>
 
 Užduotys:<br/>
-1. Sukurti algoritmą, kuris analizuoja įkeltą tekstą arba konvertuotą PDF į tekstą ir išskiria svarbius duomenis.
-2. Sukurti žodyną arba naudoti algoritmus, kad aptiktų rizikingas frazes (pvz., „dalijimasis duomenimis su trečiosiomis šalimis“).
-3. Sukurti vartotojo sąsają, kuri, aptikus riziką, parodo aiškų pranešimą apie riziką.
+1. Sukurti pranešimų rodymo sistemą, kuri vartotojui aiškiai rodo failų įkėlimo statusą, klaidas arba sėkmės patvirtinimus.
+2. Implementuoti logiką, kuri tikrina formatą prieš įkėlimą, bei siunčia pranešimus apie galimas problemas (pvz., formatas).
+3. Užtikrinti, kad pranešimai būtų rodomi dinamiškai, remiantis įkėlimo progreso būsenos pokyčiais, ir kad būtų galima pateikti tiek klaidas, tiek sėkmės žinutes.
 ***
 ### Galimybė palikti atsiliepimą
 **Vartotojas turi turėti galimybę palikti savo atsiliepimą apie produktą, jo funkcionalumą bei bendrą naudotojo patirtį.**<br/><br/>
