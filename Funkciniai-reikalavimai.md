@@ -38,6 +38,7 @@ Priėmimo kriterijai:<br/>
 1. Sistema turi rodyti visų anksčiau įkeltų dokumentų sąrašą su susijusiais metaduomenimis (data, dokumento pavadinimas, analizės santrauka).
 2. Vartotojas gali pasirinkti konkretų istorijos įrašą ir peržiūrėti detalius analizės rezultatus.
 3. Istorijos įrašai išlieka pasiekiami net ir perkrovus puslapį (naudoja local storage ar kitą saugyklą).<br/>
+
 Užduotys:<br/>
 1. Sistema įrašo kiekvieno įkeltų dokumentų analizės rezultatus į local storage su susijusiais metaduomenimis.
 2. Sistema sukuria vartotojo sąsajos modulį, skirtą istorijos peržiūrai, kuriame pateikiami visi anksčiau įkeltų dokumentų analizės įrašai.
