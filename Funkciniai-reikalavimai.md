@@ -6,7 +6,7 @@ Užduotys:<br/>
 3. Sistema pateikia mygtuką, leidžianti atsisiųsti sugeneruotą atsakymą
 ***
 ### PDF konvertavimas į tekstą
-**Sistema turi konvertuoti PDF dokumentą į tekstinį formatą.** <br/><br/>
+**Sistema leidžia konvertuoti PDF dokumentą į tekstinį formatą.** <br/><br/>
 Priėmimo kriterijai:<br/>
 1. Vartotojas gali įkelti PDF dokumentą.
 2. Sistema konvertuoja PDF turinį į paprastą tekstą.
