@@ -48,3 +48,18 @@ Užduotys:<br/>
 3. Gavus ištrynimo užklausą, sistema pašalina atitinkamus duomenis
 4. Sistema realiu laiku atnaujina istorijos peržiūros modulį ir praneša vartotojui apie sėkmingą ištrynimo operaciją
 ***
+### PDF failo konvertavimas į kintamąjį
+***Sistema turi konvertuoti PDF dokumentą į kintamąjį, kad būtų galima apdoroti ir analizuoti jo turinį.** <br/><br/>
+Priėmimo kriterijai:<br/>
+1. Vartotojas gali įkelti PDF dokumentą.
+2. Sistema konvertuoja PDF į tekstą ar kitą struktūrizuotą formatą.
+3. Konvertuotas turinys atitinka PDF dokumentą.
+4. Jei konvertavimas nepavyksta, pateikiamas klaidos pranešimas su paaiškinimu.
+5. Konvertuoti duomenys turi būti prieinami kitoms sistemoms.<br/>
+
+Užduotys:<br/>
+1. Sukurti vartotojo sąsają PDF failo įkėlimui.
+2. Sukurti algoritmą PDF konvertavimui į tekstą.
+3. Sukurti klaidos pranešimus dėl nesėkmingo konvertavimo.
+4. Užtikrinti, kad duomenys būtų prieinami kitoms sistemoms.
+***
