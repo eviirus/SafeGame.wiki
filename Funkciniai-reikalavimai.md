@@ -63,3 +63,16 @@ Užduotys:<br/>
 3. Sukurti klaidos pranešimus dėl nesėkmingo konvertavimo.
 4. Užtikrinti, kad duomenys būtų prieinami kitoms sistemoms.
 ***
+### Didelių failų apdorojimas
+**Sistema turi gebėti apdoroti didelio dydžio privatumo politikos failus, juos automatiškai skaidydama į mažesnes dalis, jei reikia.** <br/><br/>
+Priėmimo kriterijai:<br/>
+1. Failas, viršijantis dydžio limitą, automatiškai padalijamas.
+2. Sistemos našumas neturi sumažėti apdorojant suskaidytus failus.
+3. Skaidymo procesas turi išlaikyti dokumento struktūrą ir vientisumą.
+4. Sistema turi būti testuojama su įvairaus dydžio failais.
+
+Užduotys:<br/>
+1. Sukurti mechanizmą, tikrinantį failo dydį ir nusprendžiantį dėl skaidymo.
+2. Sukurti algoritmą, padalijantį failus ir išlaikantį struktūrą.
+3. Patikrinti, kad po skaidymo informacija išliktų nepakitusi.
+***
