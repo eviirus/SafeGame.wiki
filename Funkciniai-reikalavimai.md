@@ -5,7 +5,7 @@ Priėmimo kriterijai:<br/>
 2. Failas sugeneruojamas realiuoju laiku arba paimamas iš duomenų bazės, jei atsakymas jau buvo sukurtas ankščiau
 3. Sistema pateikia mygtuką, leidžianti atsisiųsti sugeneruotą atsakymą
 4. Atsisiuntimo mygtukas tampa aktyvus tik tada, kai analizė yra pilnai sugeneruota.
-5. Jei atsisiuntimo procesas nepavyksta, sistema informuoja vartotoją apie klaidą ir pateikia galimus sprendimus.
+5. Jei atsisiuntimo procesas nepavyksta, sistema informuoja vartotoją apie klaidą ir pateikia galimus sprendimus.<br/>
 Užduotys:
 1. Sukurti API endpointą, kuris sugeneruoja arba paima jau egzistuojantį atsakymą iš duomenų bazės.
 2. Pridėti atsisiuntimo mygtuką vartotojo sąsajoje, kuris tampa aktyvus tik tada, kai analizės rezultatai yra paruošti.
