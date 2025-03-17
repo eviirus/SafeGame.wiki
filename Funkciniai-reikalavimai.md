@@ -49,7 +49,7 @@ Užduotys:<br/>
 4. Sistema realiu laiku atnaujina istorijos peržiūros modulį ir praneša vartotojui apie sėkmingą ištrynimo operaciją
 ***
 ### PDF failo konvertavimas į kintamąjį
-*** Sistema turi konvertuoti PDF dokumentą į kintamąjį, kad būtų galima apdoroti ir analizuoti jo turinį.** <br/><br/>
+**Sistema turi konvertuoti PDF dokumentą į kintamąjį, kad būtų galima apdoroti ir analizuoti jo turinį.** <br/><br/>
 Priėmimo kriterijai:<br/>
 1. Vartotojas gali įkelti PDF dokumentą.
 2. Sistema konvertuoja PDF į tekstą ar kitą struktūrizuotą formatą.
