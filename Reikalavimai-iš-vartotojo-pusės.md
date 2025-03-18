@@ -1,5 +1,5 @@
-### Įkelti privatumo politiką<br/><br/>
-Priėmimo kriterijai:<br/><br/>
+### Įkelti privatumo politiką<br/>
+Priėmimo kriterijai:<br/>
 1. Jeigu įkelta privatumo politika buvo sėkmingai apdorota, sistema praneša apie sėkminga privatumo politikos įkėlimą. 
 2. Jeigu įkelta privatumo politika nebuvo sėkmingai apdorota, sistema praneša apie nesėkminga privatumo politikos įkėlimą ir prašo patikrinti įkeliamus 3. duomenys ir bandyti dar kartą.
 4. Vartotojas gali įkelti privatumo politiką įklijuojant tekstą arba įkeliant .pdf
