@@ -4,11 +4,7 @@ Priėmimo kriterijai:<br/><br/>
 2. Jeigu įkelta privatumo politika nebuvo sėkmingai apdorota, sistema praneša apie nesėkminga privatumo politikos įkėlimą ir prašo patikrinti įkeliamus 3. duomenys ir bandyti dar kartą.
 4. Vartotojas gali įkelti privatumo politiką įklijuojant tekstą arba įkeliant .pdf
 5. Jei įkeltas .pdf dokumentas, sistema konvertuos .pdf į paprastą tekstą, pašalinant netekstinius elementus.
-6. Jei įkeltas tekstas, sistema naudos įkeltą tekstą. <br/><br/>
-Užduotys:<br/>
-1. Vartotojas gali įkelti privatumo politiką įklijuojant tekstą arba įkeliant .pdf
-2. Jei įkeltas .pdf dokumentas, sistema konvertuos .pdf į paprastą tekstą, pašalinant netekstinius elementus.
-3. Jei įkeltas tekstas, sistema naudos įkeltą tekstą.
+6. Jei įkeltas tekstas, sistema naudos įkeltą tekstą. <br/>
 ***
 ### Gauti informaciją apie privatumo politiką
 **Vartotojas gali peržiūrėti rezultatą**<br/><br/>
