@@ -8,7 +8,7 @@ Priėmimo kriterijai:<br/>
 ***
 ### Gauti informaciją apie privatumo politiką
 **Vartotojas gali peržiūrėti rezultatą**<br/><br/>
-Užduotys:<br/>
+Priėmimo kriterijai:<br/>
 1. Suskaidytas teksto dalis sistema pateikia dirbtiniam intelektui.
 2. Sistema apdoroja dirbtinio intelekto atsakymą.
 3. Sistema atitinkamai pažymi kokius duomenys ir kokią prieiga turi pateiktos privatumo politikos sistema.
