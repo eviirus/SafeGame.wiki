@@ -13,7 +13,7 @@ Priėmimo kriterijai:<br/>
 1. Vartotojas gali pasirinkti norimą kalbą nustatymuose.
 2. Sistemos vartotojo sąsaja (mygtukai, pranešimai, tekstai) rodoma pasirinkta kalba.
 3. Analizės rezultatai pateikiami vartotojo pasirinkta kalba.
-4. Kalbos nustatymai išsaugomi ir pritaikomi kiekvienam sesijos metu atliktam veiksmui.
+4. Kalbos nustatymai išsaugomi ir pritaikomi kiekvienam sesijos metu atliktam veiksmui..
 ***
 ### Vartotojo Patirtis ir Sąsajos Intuityvumas
 **Sistema turi būti kuriama atsižvelgiant į aukštą vartotojo patirtį, užtikrinant intuityvią, lengvai naudojamą ir prieinamą sąsają tiek staliniams, tiek mobiliesiems įrenginiams** <br/><br/>
@@ -25,7 +25,7 @@ Priėmimo kriterijai:<br/>
 ### Sistemos patikimumas ir klaidų valdymas
 **Sistema turi būti patikima ir atspari klaidoms, kad užtikrintų nenutrūkstamą veikimą, net esant nenumatytoms situacijoms, pvz., netinkamam failo įkėlimui arba vidinėms klaidoms.** <br/><br/>
 Priėmimo kriterijai:<br/>
-1.	Sistema turi pranešti vartotojui apie klaidas ir suteikti galimybę pabandyti vėl įkelti failą.
+1.	Sistema turi pranešti vartotojui apie klaidas ir suteikti galimybę pabandyti vėl įkelti failą...
 2.	Jei failas neapdorojamas, turi būti pateikiamos klaidos priežastys.
 3.	Sistema turi turėti atsarginių kopijų kūrimo mechanizmą.
 
