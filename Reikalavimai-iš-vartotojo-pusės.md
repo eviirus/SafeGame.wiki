@@ -1,6 +1,10 @@
-### Įkelti privatumo politiką
-**Jeigu įkelta privatumo politika buvo sėkmingai apdorota, sistema praneša apie sėkminga privatumo politikos įkėlimą.** <br/>
-**Jeigu įkelta privatumo politika nebuvo sėkmingai apdorota, sistema praneša apie nesėkminga privatumo politikos įkėlimą ir prašo patikrinti įkeliamus duomenys ir bandyti dar kartą.**<br/><br/>
+### Įkelti privatumo politiką<br/><br/>
+Priėmimo kriterijai:<br/><br/>
+1. Jeigu įkelta privatumo politika buvo sėkmingai apdorota, sistema praneša apie sėkminga privatumo politikos įkėlimą. 
+2. Jeigu įkelta privatumo politika nebuvo sėkmingai apdorota, sistema praneša apie nesėkminga privatumo politikos įkėlimą ir prašo patikrinti įkeliamus 3. duomenys ir bandyti dar kartą.
+4. Vartotojas gali įkelti privatumo politiką įklijuojant tekstą arba įkeliant .pdf
+5. Jei įkeltas .pdf dokumentas, sistema konvertuos .pdf į paprastą tekstą, pašalinant netekstinius elementus.
+6. Jei įkeltas tekstas, sistema naudos įkeltą tekstą. <br/><br/>
 Užduotys:<br/>
 1. Vartotojas gali įkelti privatumo politiką įklijuojant tekstą arba įkeliant .pdf
 2. Jei įkeltas .pdf dokumentas, sistema konvertuos .pdf į paprastą tekstą, pašalinant netekstinius elementus.
@@ -14,12 +18,6 @@ Užduotys:<br/>
 3. Sistema atitinkamai pažymi kokius duomenys ir kokią prieiga turi pateiktos privatumo politikos sistema.
 4. Vartotojas gali peržiūrėti struktūrizuota informaciją apie privatumo politiką tiesiogiai sistemoje.
 5. Pateikta informacija išsaugoma duomenų bazėje, tam, kad kitam vartotojui pateikus tą pačią privatumo politiką, gauti atsakymą greičiau.
-
-***
-### 
-**Aš kaip vartotojas noriu turėti galimybę atsisiųsti privatumo politikos .**<br/><br/>
-Priėmimo kriterijai:<br/>
-
 ***
 ### Galimybė gauti pranešimus apie failų įkėlimo būseną ir galimas problemas
 **Vartotojas turi gauti aiškius ir naudingus pranešimus apie failų įkėlimo būseną ir galimas problemas.**<br/><br/>
