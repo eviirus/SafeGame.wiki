@@ -9,11 +9,10 @@ Priėmimo kriterijai:<br/>
 ### Gauti informaciją apie privatumo politiką
 **Vartotojas gali peržiūrėti rezultatą**<br/><br/>
 Priėmimo kriterijai:<br/>
-1. Suskaidytas teksto dalis sistema pateikia dirbtiniam intelektui.
-2. Sistema apdoroja dirbtinio intelekto atsakymą.
-3. Sistema atitinkamai pažymi kokius duomenys ir kokią prieiga turi pateiktos privatumo politikos sistema.
-4. Vartotojas gali peržiūrėti struktūrizuota informaciją apie privatumo politiką tiesiogiai sistemoje.
-5. Pateikta informacija išsaugoma duomenų bazėje, tam, kad kitam vartotojui pateikus tą pačią privatumo politiką, gauti atsakymą greičiau.
+1. Sistema apdoroja dirbtinio intelekto atsakymą.
+2. Sistema atitinkamai pažymi kokius duomenys ir kokią prieiga turi pateiktos privatumo politikos sistema.
+3. Vartotojas gali peržiūrėti struktūrizuota informaciją apie privatumo politiką tiesiogiai sistemoje.
+4. Pateikta informacija išsaugoma duomenų bazėje, tam, kad kitam vartotojui pateikus tą pačią privatumo politiką, gauti atsakymą greičiau.
 ***
 ### Galimybė gauti pranešimus apie failų įkėlimo būseną ir galimas problemas
 **Vartotojas turi gauti aiškius ir naudingus pranešimus apie failų įkėlimo būseną ir galimas problemas.**<br/><br/>
