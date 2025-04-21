@@ -1,5 +1,5 @@
 ### Sistema leidžia atsisiųsti sugeneruota atsakymą
-**Vartotojas turi tūrėti galimybę atsisiųsti privatumo politikos analizės rezultatus į savo įrenginį** <br/><br/>
+**Vartotojas turi tūrėti galimybę atsisiųsti privatumo politikos analizės rezultatus į savo įrenginį - E** <br/><br/>
 Priėmimo kriterijai:<br/>
 1. Sistema sukuria struktūrizuotą failą su sugeneruotu atsakymu
 2. Failas sugeneruojamas realiuoju laiku
