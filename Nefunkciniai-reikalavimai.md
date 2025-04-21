@@ -3,9 +3,8 @@
 Užduotys:<br/>
 1. Sistema patikrina, ar nėra tokio paties atsakymo duomenų bazėje
 2. Jeigu yra, patikrina kada paskutini kartą buvo įkeltas
-3. Jeigu paskutini kartą buvo įkeltas ne anksčiau nei prieš 90 dienų vykdo saugojimą
-4. Sugeneruotas atsakymas pertvarkomas į JSON formatą, tinkamą saugojimui MongoDB
-5. Sistema išsaugo naują dokumentą arba atnaujina esamą
+3. Jeigu paskutini kartą buvo įkeltas ne anksčiau nei prieš 30 dienų vykdo saugojimą
+4. Sistema išsaugo naują dokumentą arba atnaujina esamą
 ***
 ### Daugiakalbystė
 **Sistema turi palaikyti bent 3 kalbas: anglų, lietuvių, rusų.** <br/><br/>
@@ -25,11 +24,9 @@ Priėmimo kriterijai:<br/>
 ### Sistemos patikimumas ir klaidų valdymas
 **Sistema turi būti patikima ir atspari klaidoms, kad užtikrintų nenutrūkstamą veikimą, net esant nenumatytoms situacijoms, pvz., netinkamam failo įkėlimui arba vidinėms klaidoms.** <br/><br/>
 Priėmimo kriterijai:<br/>
-1.	Sistema turi pranešti vartotojui apie klaidas ir suteikti galimybę pabandyti vėl įkelti failą...
+1.	Sistema turi pranešti vartotojui apie klaidas ir suteikti galimybę pabandyti vėl įkelti failą.
 2.	Jei failas neapdorojamas, turi būti pateikiamos klaidos priežastys.
-3.	Sistema turi turėti atsarginių kopijų kūrimo mechanizmą.
 
 Užduotys:<br/>
 1.	Implementuoti klaidų pranešimą vartotojui.
-2.	Sukurti atsarginių kopijų kūrimo funkciją.
-3.	Išbandyti sistemą su klaidų scenarijais.
+2.	Išbandyti sistemą su klaidų scenarijais.
