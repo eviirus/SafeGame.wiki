@@ -30,7 +30,7 @@ Priėmimo kriterijai:<br/>
 
 Užduotys:<br/>
 1. Sukurti pranešimų rodymo sistemą, kuri vartotojui aiškiai rodo failų įkėlimo statusą, klaidas arba sėkmės patvirtinimus.
-2. Implementuoti logiką, kuri tikrina formatą prieš įkėlimą, bei siunčia pranešimus apie galimas problemas (pvz., formatas).
+2. Implementuoti logiką, kuri tikrina formatą prieš įkėlimą, bei siunčia pranešimus apie galimas problemas.
 3. Užtikrinti, kad pranešimai būtų rodomi dinamiškai, remiantis įkėlimo progreso būsenos pokyčiais, ir kad būtų galima pateikti tiek klaidas, tiek sėkmės žinutes.
 ***
 ### Galimybė palikti atsiliepimą
