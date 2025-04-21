@@ -33,10 +33,9 @@ Priėmimo kriterijai:<br/>
 4. Visa informacija vartotojui pateikiama iškart po analizės atlikimo, be papildomo laukimo.<br/>
 
 Užduotys:<br/>
-1. Sukurti API endpointą analizės rezultatams gauti (Back-end)
-2. Sukurti duomenų struktūrą analizei saugoti (Back-end)
-3. Apdoroti gautus AI analizės rezultatus į struktūrizuotą formatą (Back-end)
-4. Sukurti vartotojo sąsają rezultatų atvaizdavimui sąrašo forma (Front-end)
+1. Sukurti API endpointą analizės rezultatams gauti
+2. Apdoroti gautus AI analizės rezultatus į struktūrizuotą formatą
+3. Sukurti vartotojo sąsają rezultatų atvaizdavimui sąrašo forma
 ***
 ###  Istorijos Sekimo Funkcionalumas
 **Vartotojas turi galimybę peržiūrėti savo istoriją, kurioje rodomi anksčiau įkelti dokumentai ir jų analizės rezultatai.** <br/><br/>
