@@ -1,3 +1,10 @@
+### Pasirinkti klausimus - E<br/>
+Priėmimo kriterijai:<br/>
+1. Vartotojas iš pateiktu kategorijų gali pasirinkti į kokius klausimus nori gauti atsakymus
+2. Į duomenų bazę saugomi atsakymai į visus klausimus, tam, kad kitam vartotojui pasirinkus kitus klausimus, jis gautu atsakymą greitai
+3. Klausimų pasirinkimas turi būti intuityvus
+4. Sugeneruotas rezultatas rodomas tik tiems klausimams kuriuos vartotojas pasirinko <br/>
+***
 ### Įkelti privatumo politiką<br/>
 Priėmimo kriterijai:<br/>
 1. Jeigu įkelta privatumo politika buvo sėkmingai apdorota, sistema praneša apie sėkminga privatumo politikos įkėlimą. 
