@@ -42,7 +42,7 @@ Užduotys:<br/>
 Priėmimo kriterijai:<br/>
 1. Sistema turi rodyti visų anksčiau įkeltų dokumentų sąrašą su susijusiais metaduomenimis (data, dokumento pavadinimas, analizės santrauka).
 2. Vartotojas gali pasirinkti konkretų istorijos įrašą ir peržiūrėti detalius analizės rezultatus.
-3. Istorijos įrašai išlieka pasiekiami net ir perkrovus puslapį (naudoja local storage ar kitą saugyklą).<br/>
+3. Istorijos įrašai išlieka pasiekiami net ir perkrovus puslapį (naudoja local storage).<br/>
 
 Užduotys:<br/>
 1. Sistema įrašo kiekvieno įkeltų dokumentų analizės rezultatus į local storage su susijusiais metaduomenimis.
@@ -54,29 +54,28 @@ Užduotys:<br/>
 **Sistema leidžia vartotojui ištrinti pasirinktą istorijos įrašą arba, jei reikia, visą istoriją, taip išvalant senus ar nebereikalingus duomenis.** <br/><br/>
 Priėmimo kriterijai:<br/>
 1. Vartotojas turi matyti ištrynimo mygtuką šalia kiekvieno istorijos įrašo.
-2. Gavus ištrynimo užklausą, atitinkami duomenys pašalinami iš saugyklos (local storage ar kt.).
-3. Po ištrynimo istorijos sąrašas atnaujinamas realiu laiku, o vartotojas informuojamas apie sėkmingą operaciją.<br/>
+2. Gavus ištrynimo užklausą, atitinkami duomenys pašalinami iš saugyklos (local storage).
+3. Po ištrynimo istorijos sąrašas atnaujinamas realiu laiku<br/>
 
 Užduotys:<br/>
 1. Vartotojo sąsajoje šalia kiekvieno istorijos įrašo pateikiamas ištrynimo mygtukas.
-2. Vartotojas gali pasirinkti ištrinti konkretų įrašą arba, jei reikia, visą istoriją.
+2. Vartotojas gali pasirinkti ištrinti konkretų įrašą.
 3. Gavus ištrynimo užklausą, sistema pašalina atitinkamus duomenis.
 4. Sistema realiu laiku atnaujina istorijos peržiūros modulį ir praneša vartotojui apie sėkmingą ištrynimo operaciją.
 ***
-### Privatumo politikos analizės gavimas pagal pavadinimą
-**Sistema turi patikrinti, ar privatumo politikos analizė, kurios pavadinimas sutampa su įkelta politika, jau egzistuoja duomenų bazėje. Jei analizė su tokiu pavadinimu jau yra, sistema turi pateikti šiuos rezultatus vartotojui.** <br/><br/>
+### Privatumo politikos analizės gavimas iš duomenų bazės
+**Sistema turi patikrinti, ar privatumo politikos analizė, kurios turinys sutampa su įkelta politika, jau egzistuoja duomenų bazėje. Jei analizė su tokiu turiniu jau yra, sistema turi pateikti šiuos rezultatus vartotojui.** <br/><br/>
 Priėmimo kriterijai:<br/>
-1. Kai vartotojas įkelia dokumentą, sistema patikrina, ar jo analizės rezultatai jau yra duomenų bazėje.
-2. Dokumentų unikalumas nustatomas pagal pavadinimą ir (arba) turinio parašą (angl. hash).
+1. Kai vartotojas įkelia dokumentą, sistema patikrina, ar jo turinys jau yra duomenų bazėje.
+2. Dokumentų unikalumas nustatomas naudojant funkciją, kuri tikrina kiek procentų dokumentai sutampa.
 3. Jei rezultatai egzistuoja, sistema pateikia išsaugotus duomenis be pakartotinio analizavimo.
 4. Jei rezultatai neegzistuoja, sistema atlieka naują analizę ir išsaugo gautus duomenis.
-5. Jei paieškos metu įvyksta klaida, vartotojui pateikiamas aiškus klaidos pranešimas.<br/>
+5. Jei paieškos metu įvyksta klaida, vartotojas gauna rezultatą ne iš duomenų bazės, bet iš DI.<br/>
 
 Užduotys:<br/>
-1. Implementuoti dokumento paieškos mechanizmą duomenų bazėje, naudojant pavadinimą ir turinio parašą.(Back-end)
-2. Užtikrinti, kad sistema tinkamai išsaugo naujai atliktos analizės rezultatus, jei jų dar nėra duomenų bazėje.(Back-end)
-3. Pridėti logiką vartotojo sąsajoje, kad būtų parodyta, jei analizės rezultatai jau egzistuoja.(Front-end)
-4. Užtikrinti, kad vartotojas gautų aiškų pranešimą, kai rezultatai pateikiami iš duomenų bazės, o ne iš naujos analizės.(Front-end)
+1. Implementuoti dokumento paieškos mechanizmą duomenų bazėje, naudojant turinį.
+2. Užtikrinti, kad sistema tinkamai išsaugo naujai atliktos analizės rezultatus, jei jų dar nėra duomenų bazėje.
+3. Jeigu nepavyksta gauti rezultatų iš duomenų bazės, sugeneruoti naujus.
 ***
 ### Didelių failų apdorojimas
 **Sistema turi gebėti apdoroti didelio dydžio privatumo politikos failus, juos automatiškai skaidydama į mažesnes dalis, jei reikia.** <br/><br/>
