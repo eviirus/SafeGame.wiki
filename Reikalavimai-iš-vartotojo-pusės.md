@@ -29,8 +29,8 @@ Užduotys:<br/>
 ### Galimybė palikti atsiliepimą
 **Vartotojas turi turėti galimybę palikti savo atsiliepimą apie produktą, jo funkcionalumą bei bendrą naudotojo patirtį.**<br/><br/>
 Priėmimo kriterijai:<br/>
-1. Atsiliepimų forma yra pasiekiama iš pagrindinio meniu arba asmeninio skydelio.
-2. Vartotojas gali įvesti tekstinį atsiliepimą ir pasirinkti reitingą (pvz., 1-5 žvaigždutės).
+1. Atsiliepimų forma yra pasiekiama iš pagrindinio meniu.
+2. Vartotojas gali įvesti tekstinį atsiliepimą ir pasirinkti reitingą.
 3. Sėkmingai pateiktas atsiliepimas rodomas atsiliepimų sąraše.<br/>
 
 Užduotys:<br/>
